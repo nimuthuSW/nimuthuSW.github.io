@@ -78,6 +78,12 @@ body {
   color: var(--white);
 }
 
+.brand-logo {
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+}
+
 .brand-wordmark {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 1.35rem;
