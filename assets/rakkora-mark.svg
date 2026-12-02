@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="rakkoraGradMain" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="rakkoraGradAccent" x1="56" y1="64" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <!-- Left architectural pillar -->
+  <path d="M26 20H46V108H26V20Z" fill="url(#rakkoraGradMain)" />
+  <!-- Upper chevron / code-bracket bowl -->
+  <path d="M46 20H82L102 40V52L82 72H46V54H76L84 46L76 38H46V20Z" fill="url(#rakkoraGradMain)" />
+  <!-- Forward-slash dynamic leg -->
+  <path d="M62 72H84L106 108H82L62 72Z" fill="url(#rakkoraGradAccent)" />
+</svg>
