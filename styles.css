@@ -413,6 +413,15 @@ h2 {
   color: var(--cyan);
 }
 
+.featured-project {
+  display: grid;
+  grid-template-columns: minmax(0, 680px);
+}
+
+.work-card-featured {
+  padding: 36px;
+}
+
 .work-result {
   margin-top: auto;
   padding-top: 12px;
